@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    body {
+      background-color: #ffffff;
+      color: #333;
+      scroll-behavior: smooth;
+      font-family: "Roboto", sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #008080;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 500;
+      font-size: 1.3rem;
+      margin-left: 25px;
+    }
+    .nav-link:hover {
+      color: #b3e6e6 !important;
+    }
+
+    /* Buttons */
+    .btn-teal {
+      background-color: #008080;
+      color: white;
+      transition: 0.3s;
+      font-size: 20px;
+    }
+    .btn-light{
+        font-size: 16px;
+    }
+    .btn-teal:hover {
+      background-color: #006666;
+      transform: scale(1.05);
+      color: white;
+    }
+    .btn-blue {
+      background-color: #007bff;
+      color: white;
+      font-size: 16px;
+    }
+    .btn-blue:hover {
+      background-color: #0056b3;
+      color: white;
+    }
+
+    /* Hero Section */
+    #home {
+      background: url('assets/banner.png') center/cover no-repeat;
+      color: white;
+      text-align: left;
+      padding: 180px 0;
+      position: relative;
+    }
+    #home::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    #home .content {
+      position: relative;
+      z-index: 2;
+    }
+    #home h1 {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .section-title {
+      color: #008080;
+      font-weight: 700;
+    }
+
+    /* Card Hover */
+    .service-card {
+      transition: all 0.4s ease;
+      background-color: #f8f9fa;
+    }
+    .service-card:hover {
+      background-color: #e0f7fa;
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .service-card button {
+      background-color: #008080;
+      color: white;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+    .service-card button:hover {
+      background-color: #006666;
+      transform: scale(1.05);
+    }
+
+    .pricing-card:hover {
+      background-color: #e0f7fa;
+      transform: scale(1.03);
+      transition: all 0.3s ease-in-out;
+    }
+
+    /* About us */
+
+    #about img{
+        width: 80%;
+    }
+    #about .section-title{
+        font-size: 3rem;
+    }
+
+
+    /* Testimonials */
+    #testimonials {
+      background-color: #f0fafa;
+      padding: 80px 0;
+    }
+    .testimonial-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 25px;
+      transition: 0.3s;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+    }
+    .testimonial-card img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    .testimonial-card h5 {
+      color: #008080;
+      font-weight: 600;
+    }
+    .testimonial-card p {
+      font-style: italic;
+      color: #555;
+    }
+
+    /* Contact Us */
+
+     #contact img{
+        width: 80%;
+    }
+
+    footer {
+      background-color: #008080;
+      color: white;
+      padding: 20px 0;
+    }

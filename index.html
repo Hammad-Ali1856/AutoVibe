@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoVibe - Drive Your Dream</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fs-2 fw-bold" href="#">AutoVibe</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="text-white fs-3">☰</span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn btn-blue me-2 ">Login</button>
+        <button class="btn btn-light text-teal ">Sign Up</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="container">
+      <div class="content col-md-6" data-aos="fade-right">
+        <h1 class="mb-3">Drive Your Dream Car</h1>
+        <p class="fs-3">Explore premium cars with style, comfort, and performance. Book your dream car today!</p>
+        <button class="btn btn-teal px-4 mt-3 fs-4">Explore Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-5 text-center bg-light">
+    <div class="container">
+      <h2 class="section-title mb-5" data-aos="fade-up">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card service-card shadow h-100">
+            <img src="assets/gallery-1.png" class="card-img-top rounded-top" alt="Car Rental">
+            <div class="card-body">
+              <h5 class="card-title text-primary fw-bold">Car Rental</h5>
+              <p>"Premium cars available for daily, weekend, or long-term rentals. Choose from economy, sedan, and luxury vehicles to match your style and budget."</p>
+              <button>Read More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card service-card shadow h-100">
+            <img src="assets/gallery-2.png" class="card-img-top rounded-top" alt="Maintenance">
+            <div class="card-body">
+              <h5 class="card-title text-primary fw-bold">Car Maintenance</h5>
+              <p>"Comprehensive maintenance services for all car brands. From routine servicing to advanced repairs, we ensure your car stays in perfect condition."</p>
+              <button>Read More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card service-card shadow h-100">
+            <img src="assets/gallery-3.png" class="card-img-top rounded-top" alt="Insurance">
+            <div class="card-body">
+              <h5 class="card-title text-primary fw-bold">Insurance</h5>
+              <p>"Reliable car insurance packages with quick claims. Roadside assistance and 24/7 support to keep you worry-free while driving.".</p>
+              <button>Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container d-flex flex-column flex-md-row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="assets/about-11.jpg" class="img-fluid rounded shadow-lg" alt="About">
+      </div>
+      <div class="col-md-6 ps-md-5 mt-3 mt-md-0" data-aos="fade-left">
+        <h2 class="section-title mb-3 ">About Us</h2>
+        <p class="fs-5">AutoVibe provide premium automotive experiences for car enthusiasts and everyday drivers alike. From luxury car rentals to reliable maintenance and insurance services, our mission is to make every ride smooth, safe, and enjoyable. With a team of experts and a commitment to quality, AutoVibe is your trusted partner for all things cars.</p>
+        <button class="btn btn-teal mt-3">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-5 bg-light text-center">
+    <div class="container">
+      <h2 class="section-title mb-5" data-aos="fade-up">Our Pricing</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card pricing-card p-4 shadow h-100">
+            <h4 class="text-primary">Basic</h4>
+            <h2>$49<span class="fs-6">/day</span></h2>
+            <ul class="list-unstyled my-3">
+              <li>✔ Economy Car</li>
+              <li>✔ Basic Insurance</li>
+              <li>✔ 24/7 Support</li>
+            </ul>
+            <button class="btn btn-teal">Choose Plan</button>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card pricing-card p-4 shadow h-100">
+            <h4 class="text-primary">Standard</h4>
+            <h2>$79<span class="fs-6">/day</span></h2>
+            <ul class="list-unstyled my-3">
+              <li>✔ Sedan Car</li>
+              <li>✔ Premium Insurance</li>
+              <li>✔ Free GPS</li>
+            </ul>
+            <button class="btn btn-teal">Choose Plan</button>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="card pricing-card p-4 shadow h-100">
+            <h4 class="text-primary">Luxury</h4>
+            <h2>$129<span class="fs-6">/day</span></h2>
+            <ul class="list-unstyled my-3">
+              <li>✔ Luxury Car</li>
+              <li>✔ Full Insurance</li>
+              <li>✔ VIP Assistance</li>
+            </ul>
+            <button class="btn btn-teal">Choose Plan</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="text-center">
+    <div class="container">
+      <h2 class="section-title mb-5">What Our Clients Say</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="testimonial-card">
+            <img src="https://randomuser.me/api/portraits/men/31.jpg" alt="">
+            <h5>Ali Raza</h5>
+            <p>"AutoVibe ki service bilkul top-notch hai! Booking process smooth tha, aur car bilkul perfect condition me mili. Staff friendly aur helpful tha. Definitely recommend karunga!".</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="testimonial-card">
+            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="">
+            <h5>Sara Khan</h5>
+            <p>"Luxury car ka experience AutoVibe ke saath zabardast tha. Har cheez organized aur professional thi. Car stylish aur comfortable thi, aur pickup/drop ka process hassle-free tha."</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="testimonial-card">
+            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="">
+            <h5>Hassan Ahmed</h5>
+            <p>"Affordable pricing ke saath premium cars! AutoVibe ne mere liye weekend trip memorable bana diya. Insurance aur support services bhi top class hain. Main ab regular customer hoon!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container d-flex flex-column flex-md-row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <h2 class="section-title mb-3">Contact Us</h2>
+        <form class="bg-white p-4 rounded shadow">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Full Name">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email">
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+          </div>
+          <button class="btn btn-teal w-100">Send Message</button>
+        </form>
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0 text-center" data-aos="fade-left">
+        <img src="assets/instagram-4.png" class="img-fluid rounded shadow-lg" alt="Contact">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <p class="mb-0">&copy; 2025 CarX. All Rights Reserved. | Designed by Hammad Ali</p>
+  </footer>
+
+  <!-- Bootstrap JS + AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
